@@ -17,7 +17,21 @@ EDU={
           '<b>경력증명서</b>: 국민연금 가입내역서, 고용보험 내역서, 폐업신고서 등 사업장 및 경력 기간이 확인되는 서류',
           '<b>생/손보 유경력자 추가서류</b>: 금융사고 이력이 기재된 보험회사 경력증명서 (직전 2년 한정 / 은행, 증권사 출신 제외)'],
 }
+# ---------------- 검색 등록 (네이버 서치어드바이저 소유확인 코드는 아래 한 줄만 바꾸면 됩니다)
+NAVER_VERIFY=''
+GOOGLE_VERIFY=''
+SITE='https://'+open(os.path.join(OUT,'CNAME')).read().strip()
+PAGES=[]
 def page(fn,title,desc,body):
+    PAGES.append(fn)
+    url=SITE+'/'+('' if fn=='index.html' else fn)
+    seo=f'''<link rel="canonical" href="{url}">
+<meta property="og:url" content="{url}">
+<meta property="og:site_name" content="삼성생명 대전GFC">
+<meta property="og:image" content="{SITE}/assets/img/hero.jpg">
+<meta property="og:locale" content="ko_KR">'''
+    if NAVER_VERIFY: seo+=f'\n<meta name="naver-site-verification" content="{NAVER_VERIFY}">'
+    if GOOGLE_VERIFY: seo+=f'\n<meta name="google-site-verification" content="{GOOGLE_VERIFY}">'
     body=body.replace('%%EDU_MONTH%%',EDU['month'])
     import re as _re
     body=_re.sub(r'(img/[A-Za-z0-9_\-]+\.(?:jpg|png|svg))(?=[)"\'])',r'\1?v='+IMGV,body)
@@ -31,6 +45,7 @@ def page(fn,title,desc,body):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="website">
+{seo}
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -389,6 +404,13 @@ page('privacy.html',f'개인정보 처리방침 | {T}','개인정보 처리방�
 <h3>6. 개인정보 보호 책임자</h3><p><span data-s="branch"></span> <span data-s="manager"></span> <span data-s="managerTitle"></span> · <a data-s="phone-link"></a> · <a data-s="email-link"></a></p>
 </div></section>''')
 print('built')
+
+# ---------------- robots.txt / sitemap.xml
+_today=time.strftime('%Y-%m-%d')
+_pri={'index.html':'1.0','recruit.html':'0.9','apply.html':'0.9','briefing.html':'0.8','privacy.html':'0.3'}
+_urls=''.join(f"  <url><loc>{SITE}/{'' if f=='index.html' else f}</loc><lastmod>{_today}</lastmod><priority>{_pri.get(f,'0.7')}</priority></url>\n" for f in PAGES)
+open(os.path.join(OUT,'sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+_urls+'</urlset>\n')
+open(os.path.join(OUT,'robots.txt'),'w').write(f'User-agent: *\nAllow: /\nDisallow: /_gen/\n\nSitemap: {SITE}/sitemap.xml\n')
 
 _c=open(_css).read()
 _c=re.sub(r'(img/[A-Za-z0-9_\-]+\.(?:jpg|png|svg))(\?v=\d+)?\)',lambda m:m.group(1)+'?v='+IMGV+')',_c)
