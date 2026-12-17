@@ -794,3 +794,7 @@ a.pcard:hover{box-shadow:0 14px 30px rgba(15,22,38,.25)}
 .card.bgimg.wcard>*,.card.bgimg.story>*,.card.bgimg.sup>*{position:relative;z-index:1}
 .rcard strong{font-size:22px;letter-spacing:-.01em}
 @media (max-width:640px){.rcard strong{font-size:18px}}
+.edu-next{margin-top:64px;padding-top:48px;border-top:1px solid #E4DED0}
+.edu-mh{font-size:28px;font-weight:800;color:var(--ink);letter-spacing:-.02em;margin:0 0 6px}
+.edu-org{color:#6B7080;font-size:15px;margin:0 0 18px}
+@media (max-width:640px){.edu-mh{font-size:22px}.edu-next{margin-top:44px;padding-top:34px}}
