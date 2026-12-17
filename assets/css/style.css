@@ -822,3 +822,13 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 .steps.comp .step.cimg{background:linear-gradient(180deg,rgba(15,22,38,.55) 0%,rgba(15,22,38,.62) 45%,rgba(15,22,38,.9) 100%),var(--img) center/cover no-repeat,#161F33!important}
 .steps.comp .step.cimg:after{opacity:.22}
 .steps.comp .step.cimg h3,.steps.comp .step.cimg p{text-shadow:0 1px 10px rgba(0,0,0,.4)}
+/* 수수료 지폐 묶음 그래프 */
+.fee .bar b.billed{background:none!important;box-shadow:none!important;border-radius:0!important;display:flex;align-items:flex-end;justify-content:center;max-width:none!important;filter:drop-shadow(0 10px 14px rgba(15,22,38,.18))}
+.fee .bar b.billed svg{display:block}
+.fee-ln{position:absolute;left:0;right:0;border-top:2px dashed rgba(58,71,102,.4);pointer-events:none;z-index:0}
+.fee-br{position:absolute;right:-6px;width:12px;border:3px solid #C4A66A;border-left:0;border-radius:0 6px 6px 0;z-index:2}
+.fee .rise{flex:0 0 170px!important;align-self:flex-end!important;margin:0!important;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.fee .rise .rise-k{font-size:15px;font-weight:600;color:#5A6888}
+.fee .rise strong{background:none!important;padding:0!important;color:#9E7F45!important;font-size:34px!important;font-weight:700!important;line-height:1.2;letter-spacing:-.02em;white-space:nowrap}
+.fee .rise em{font-style:normal;font-size:17px!important;font-weight:600!important;color:#161F33!important;margin-top:2px!important}
+@media(max-width:768px){.fee .rise{flex-basis:110px!important}.fee .rise strong{font-size:24px!important}.fee .rise em{font-size:14px!important}.fee .rise .rise-k{font-size:12px}}
