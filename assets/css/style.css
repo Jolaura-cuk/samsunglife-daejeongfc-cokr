@@ -802,3 +802,4 @@ a.pcard:hover{box-shadow:0 14px 30px rgba(15,22,38,.25)}
 .edu-mh em{font-style:normal;color:#B8955A}
 .edu-next{margin-top:110px;padding-top:80px}
 @media (max-width:640px){.edu-next{margin-top:64px;padding-top:48px}}
+em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
