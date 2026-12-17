@@ -811,3 +811,10 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 .tbl td{background:#fff!important;border:1px solid #E6E0D2!important;border-left:0!important;border-radius:0 6px 6px 0;color:var(--ink);font-weight:600;font-size:16.5px}
 @media (max-width:640px){.tbl th{width:96px;padding:16px 14px!important;font-size:15px}.tbl td{padding:16px 16px!important;font-size:14.5px}}
 @media (max-width:640px){.tbl tr{display:block;margin-bottom:12px}.tbl th,.tbl td{display:block;width:auto!important}.tbl th{border-radius:6px 6px 0 0;border-right:0!important;border-bottom:3px solid var(--gold)!important;padding:12px 16px!important}.tbl td{border-left:1px solid #E6E0D2!important;border-top:0!important;border-radius:0 0 6px 6px}}
+/* STEP photo cards (지원부터 위촉까지) */
+.steps:not(.comp) .step.pstep{position:relative;overflow:hidden;min-height:300px!important;background:#161F33 var(--img) center/cover no-repeat!important;isolation:isolate}
+.steps:not(.comp) .step.pstep:after{display:block!important;content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,22,38,.42) 0%,rgba(15,22,38,.58) 45%,rgba(15,22,38,.88) 100%)!important;filter:none!important;opacity:1!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;-webkit-mask-image:none!important;mask-image:none!important}
+.steps:not(.comp) .step.pstep:nth-child(4){border-top:3px solid var(--gold)!important}
+.steps:not(.comp) .step.pstep h3,.steps:not(.comp) .step.pstep p{position:relative;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.steps:not(.comp) .step.pstep:nth-child(2){background-position:center 55%!important}
+.steps:not(.comp) .step.pstep:nth-child(4){background-position:center 62%!important}

@@ -161,10 +161,10 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>지원부터 <span class="c-blue">위촉까지</span>의 과정</h2><p class="one">지원 후 직무설명, 면접(지역단장), 등록교육, 최종합격 및 코드 부여 순으로 진행됩니다. 세부 일정은 모집 담당자에게 확인해 주세요.</p></div>
 <div class="steps">
-<div class="step"><h3>직무설명</h3><p>GFC의 업무와 활동 방식, 지원 제도를 안내합니다.</p></div>
-<div class="step"><h3>면접</h3><p>지역단장 면접을 통해 지원자의 경험과 활동 적합성을 확인합니다.</p></div>
-<div class="step"><h3>등록교육</h3><p>위촉 및 활동에 필요한 등록교육을 진행합니다.</p></div>
-<div class="step"><h3>최종합격 · 코드 부여</h3><p>등록교육을 마친 뒤 최종합격자에게 GFC 코드가 부여됩니다.</p></div>
+<div class="step pstep" style="--img:url(../img/step1.jpg)"><h3>직무설명</h3><p>GFC의 업무와 활동 방식, 지원 제도를 안내합니다.</p></div>
+<div class="step pstep" style="--img:url(../img/step2.jpg)"><h3>면접</h3><p>지역단장 면접을 통해 지원자의 경험과 활동 적합성을 확인합니다.</p></div>
+<div class="step pstep" style="--img:url(../img/step3.jpg)"><h3>등록교육</h3><p>위촉 및 활동에 필요한 등록교육을 진행합니다.</p></div>
+<div class="step pstep" style="--img:url(../img/step4.jpg)"><h3>최종합격 · 코드 부여</h3><p>등록교육을 마친 뒤 최종합격자에게 GFC 코드가 부여됩니다.</p></div>
 </div></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>궁금한 내용을 더 <span class="c-blue">자세히</span> 확인해보세요</h2></div>
@@ -192,10 +192,10 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>지원부터 위촉까지, <span class="c-blue">네 단계</span>로 진행됩니다</h2></div>
 <div class="steps">
-<div class="step"><h3>직무설명</h3><p>GFC의 업무와 활동 방식, 지원 제도를 안내합니다.</p></div>
-<div class="step"><h3>TS (지역단장 면접)</h3><p>지원자의 경험과 활동 적합성을 확인합니다.</p></div>
-<div class="step"><h3>등록교육</h3><p>위촉 및 활동에 필요한 등록교육을 진행합니다.</p></div>
-<div class="step"><h3>최종합격 · 코드 부여</h3><p>등록교육을 마친 뒤 최종합격자에게 GFC 코드가 부여됩니다.</p></div>
+<div class="step pstep" style="--img:url(../img/step1.jpg)"><h3>직무설명</h3><p>GFC의 업무와 활동 방식, 지원 제도를 안내합니다.</p></div>
+<div class="step pstep" style="--img:url(../img/step2.jpg)"><h3>TS (지역단장 면접)</h3><p>지원자의 경험과 활동 적합성을 확인합니다.</p></div>
+<div class="step pstep" style="--img:url(../img/step3.jpg)"><h3>등록교육</h3><p>위촉 및 활동에 필요한 등록교육을 진행합니다.</p></div>
+<div class="step pstep" style="--img:url(../img/step4.jpg)"><h3>최종합격 · 코드 부여</h3><p>등록교육을 마친 뒤 최종합격자에게 GFC 코드가 부여됩니다.</p></div>
 </div><p class="note">협회 시험의 응시자격과 삼성생명 GFC의 모집·위촉 기준은 구분하여 확인해야 합니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="eyebrow">GTC 교육</span><h2>기초부터 법인 과제까지, <span class="c-blue">단계별로</span> 배웁니다</h2><p>입문 과정과 지역단·연수소 교육, GTC I~IV 과정으로 단계별 활동을 준비합니다.</p></div>
