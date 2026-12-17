@@ -19,7 +19,22 @@ EDU={
           '<b>중식 제공</b>'],
 }
 EDU2=None  # 다음 달 일정이 나오면 EDU와 같은 형식으로 채우기
+# ---------------- 검색 등록 (네이버 서치어드바이저 소유확인 코드는 아래 한 줄만 바꾸면 됩니다)
+NAVER_VERIFY='e37257ef3546de8e2bfe8ec2f7dc52c62482aa92'
+GOOGLE_VERIFY=''
+SITE='https://'+open(os.path.join(OUT,'CNAME')).read().strip()
+PAGES=[]
 def page(fn,title,desc,body):
+    PAGES.append(fn)
+    url=SITE+'/'+('' if fn=='index.html' else fn)
+    seo=f'''<link rel="canonical" href="{url}">
+<meta property="og:url" content="{url}">
+<meta property="og:site_name" content="삼성생명 GFC 채용">
+<meta property="og:image" content="{SITE}/assets/img/hero.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta name="keywords" content="삼성생명 GFC 채용, 삼성생명 대전 GFC 채용, 삼성생명 대전GFC, 대전삼성법인지점, 기업재무컨설턴트, 법인컨설턴트, GFC 모집">'''
+    if NAVER_VERIFY: seo+=f'\n<meta name="naver-site-verification" content="{NAVER_VERIFY}">'
+    if GOOGLE_VERIFY: seo+=f'\n<meta name="google-site-verification" content="{GOOGLE_VERIFY}">'
     body=body.replace('%%EDU_MONTH%%',EDU['month'])
     import re as _re
     body=_re.sub(r'(img/[A-Za-z0-9_\-]+\.(?:jpg|png|svg))(?=[)"\'])',r'\1?v='+IMGV,body)
@@ -33,6 +48,7 @@ def page(fn,title,desc,body):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="website">
+{seo}
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -56,11 +72,11 @@ CTA='''<div class="wrap"><section class="cta cta2"><div class="cta-txt"><span cl
 def links(items):
     return '<div class="grid">'+''.join(f'<a class="card white" href="{h}"><h3>{t}</h3><p>{d}</p><span class="more">자세히 보기 →</span></a>' for h,t,d in items)+'</div>'
 
-T='삼성생명 대전GFC'
+T='삼성생명 대전 GFC 채용'
 def pcards(items):
     return '<div class="grid">'+''.join(f'<a class="pcard" href="{h}"><div class="pimg" style="background-image:url(assets/img/{img})"></div><div class="pbody"><h3>{t}</h3><p>{d}</p><span class="more">자세히 보기 →</span></div></a>' for h,img,t,d in items)+'</div>'
 # ---------------- index
-page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대전 삼성법인지점. 기업의 보장과 재무 위험을 함께 살피는 법인컨설팅 전문가를 모집합니다.','''
+page('index.html','삼성생명 GFC 채용','기업재무컨설턴트 | 삼성생명 대전삼성법인지점 GFC사업부와 함께 할 인재를 찾습니다.','''
 <section class="hero-bg"><div class="wrap">
 <div class="hero-txt">
 <span class="eyebrow">SAMSUNG LIFE · 법인컨설팅 전문가 GFC 모집</span>
@@ -402,6 +418,13 @@ page('privacy.html',f'개인정보 처리방침 | {T}','개인정보 처리방�
 <h3>6. 개인정보 보호 책임자</h3><p><span data-s="branch"></span> <span data-s="manager"></span> <span data-s="managerTitle"></span> · <a data-s="phone-link"></a> · <a data-s="email-link"></a></p>
 </div></section>''')
 print('built')
+
+# ---------------- robots.txt / sitemap.xml
+_today=time.strftime('%Y-%m-%d')
+_pri={'index.html':'1.0','recruit.html':'0.9','apply.html':'0.9','briefing.html':'0.8','privacy.html':'0.3'}
+_urls=''.join(f"  <url><loc>{SITE}/{'' if f=='index.html' else f}</loc><lastmod>{_today}</lastmod><priority>{_pri.get(f,'0.7')}</priority></url>\n" for f in PAGES)
+open(os.path.join(OUT,'sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+_urls+'</urlset>\n')
+open(os.path.join(OUT,'robots.txt'),'w').write(f'User-agent: *\nAllow: /\nDisallow: /_gen/\n\nSitemap: {SITE}/sitemap.xml\n')
 
 _c=open(_css).read()
 _c=re.sub(r'(img/[A-Za-z0-9_\-]+\.(?:jpg|png|svg))(\?v=\d+)?\)',lambda m:m.group(1)+'?v='+IMGV+')',_c)
