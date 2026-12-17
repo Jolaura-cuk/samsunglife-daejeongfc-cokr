@@ -798,3 +798,5 @@ a.pcard:hover{box-shadow:0 14px 30px rgba(15,22,38,.25)}
 .edu-mh{font-size:28px;font-weight:800;color:var(--ink);letter-spacing:-.02em;margin:0 0 6px}
 .edu-org{color:#6B7080;font-size:15px;margin:0 0 18px}
 @media (max-width:640px){.edu-mh{font-size:22px}.edu-next{margin-top:44px;padding-top:34px}}
+.edu-head{margin:0 0 18px}.edu-eb{display:block;font-size:13px;font-weight:800;letter-spacing:.22em;color:var(--gold);margin-bottom:10px}
+.edu-mh em{font-style:normal;color:#B8955A}
