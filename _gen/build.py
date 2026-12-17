@@ -27,7 +27,7 @@ def page(fn,title,desc,body):
     url=SITE+'/'+('' if fn=='index.html' else fn)
     seo=f'''<link rel="canonical" href="{url}">
 <meta property="og:url" content="{url}">
-<meta property="og:site_name" content="삼성생명 대전GFC">
+<meta property="og:site_name" content="삼성생명 GFC 채용">
 <meta property="og:image" content="{SITE}/assets/img/hero.jpg">
 <meta property="og:locale" content="ko_KR">'''
     if NAVER_VERIFY: seo+=f'\n<meta name="naver-site-verification" content="{NAVER_VERIFY}">'
@@ -69,11 +69,11 @@ CTA='''<div class="wrap"><section class="cta cta2"><div class="cta-txt"><span cl
 def links(items):
     return '<div class="grid">'+''.join(f'<a class="card white" href="{h}"><h3>{t}</h3><p>{d}</p><span class="more">자세히 보기 →</span></a>' for h,t,d in items)+'</div>'
 
-T='삼성생명 대전GFC'
+T='삼성생명 GFC 채용'
 def pcards(items):
     return '<div class="grid">'+''.join(f'<a class="pcard" href="{h}"><div class="pimg" style="background-image:url(assets/img/{img})"></div><div class="pbody"><h3>{t}</h3><p>{d}</p><span class="more">자세히 보기 →</span></div></a>' for h,img,t,d in items)+'</div>'
 # ---------------- index
-page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대전 삼성법인지점. 기업의 보장과 재무 위험을 함께 살피는 법인컨설팅 전문가를 모집합니다.','''
+page('index.html','삼성생명 GFC 채용','기업재무컨설턴트 | 삼성생명 대전삼성법인지점 GFC사업부와 함께 할 인재를 찾습니다.','''
 <section class="hero-bg"><div class="wrap">
 <div class="hero-txt">
 <span class="eyebrow">SAMSUNG LIFE · 법인컨설팅 전문가 GFC 모집</span>
