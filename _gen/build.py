@@ -263,11 +263,11 @@ page('compensation.html',f'보상 &amp; 비전 | {T}','삼성생명 GFC의 소�
 <p>본인의 의지와 노력 여하에 따라 상한선 없는 수수료를 받게 됩니다. 단, 위촉초기에는 활동비를 지급해서 활동에 집중할 수 있는 시간을 확보해 줍니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="steps comp">
-<div class="step" data-en="EARLY STAGE"><span class="snum">STEP 1</span><h3>활동 초기</h3><p>위촉초기 활동비 지급</p></div>
+<div class="step cimg" style="--img:url(../img/comp1.jpg)" data-en="EARLY STAGE"><span class="snum">STEP 1</span><h3>활동 초기</h3><p>위촉초기 활동비 지급</p></div>
 <div class="sarrow" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M6 20 H30 M20 9 L32 20 L20 31" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<div class="step" data-en="FOCUS"><span class="snum">STEP 2</span><h3>활동 과정</h3><p>활동에 집중할 수 있는 시간 확보</p></div>
+<div class="step cimg" style="--img:url(../img/comp2.jpg)" data-en="FOCUS"><span class="snum">STEP 2</span><h3>활동 과정</h3><p>활동에 집중할 수 있는 시간 확보</p></div>
 <div class="sarrow" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M6 20 H30 M20 9 L32 20 L20 31" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<div class="step" data-en="GROWTH &amp; REWARD"><span class="snum">STEP 3</span><h3>성장과 보상</h3><p>본인의 의지와 노력 여하에 따라 상한선 없는 수수료</p></div>
+<div class="step cimg" style="--img:url(../img/comp3.jpg)" data-en="GROWTH &amp; REWARD"><span class="snum">STEP 3</span><h3>성장과 보상</h3><p>본인의 의지와 노력 여하에 따라 상한선 없는 수수료</p></div>
 </div></div></section>
 
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>GFC <span class="c-blue">소득체계</span></h2></div>

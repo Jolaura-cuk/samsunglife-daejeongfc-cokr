@@ -818,3 +818,7 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 .steps:not(.comp) .step.pstep h3,.steps:not(.comp) .step.pstep p{position:relative;text-shadow:0 1px 8px rgba(0,0,0,.35)}
 .steps:not(.comp) .step.pstep:nth-child(2){background-position:center 55%!important}
 .steps:not(.comp) .step.pstep:nth-child(4){background-position:center 62%!important}
+/* 보상 STEP photo cards */
+.steps.comp .step.cimg{background:linear-gradient(180deg,rgba(15,22,38,.55) 0%,rgba(15,22,38,.62) 45%,rgba(15,22,38,.9) 100%),var(--img) center/cover no-repeat,#161F33!important}
+.steps.comp .step.cimg:after{opacity:.22}
+.steps.comp .step.cimg h3,.steps.comp .step.cimg p{text-shadow:0 1px 10px rgba(0,0,0,.4)}
