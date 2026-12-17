@@ -18,7 +18,7 @@ EDU={
           '<b>생/손보 유경력자 추가서류</b>: 금융사고 이력이 기재된 보험회사 경력증명서 (직전 2년 한정 / 은행, 증권사 출신 제외)'],
 }
 # ---------------- 검색 등록 (네이버 서치어드바이저 소유확인 코드는 아래 한 줄만 바꾸면 됩니다)
-NAVER_VERIFY=''
+NAVER_VERIFY='e37257ef3546de8e2bfe8ec2f7dc52c62482aa92'
 GOOGLE_VERIFY=''
 SITE='https://'+open(os.path.join(OUT,'CNAME')).read().strip()
 PAGES=[]
