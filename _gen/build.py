@@ -4,20 +4,6 @@ _css=os.path.join(sys.argv[1] if len(sys.argv)>1 else '.','assets/css/style.css'
 import sys; OUT=sys.argv[1] if len(sys.argv)>1 else '.'
 # ---------------- education schedule (매달 이 EDU 블록만 바꾸면 됩니다)
 EDU={
- 'month':'12월','title':"26.12월 GFC 입문과정 교육일정",'org':'충청법인지역단','updated':"26. 11. 16(월) 기준",
- 'period':'채용기간 1~11일 (당월 15일 입문교육 시작) / 16~31일 (익월 1일 입문교육 시작)',
- 'rows':[
-  ('TS 및 서류마감','면접','~12/3(목)','',['제출 서류: 동의서, 초본, 통장사본, 경력증명서(3년 이상)','복장: 정장']),
-  ('등록 시험 (G0)','','12/4(금) ~ 12/11(금)','총 6일 · 등록시험 12/14(월) 예정 · 10:00~17:00 (종료시간 인별 변동 가능)',['장소: 17층 교육장 (대전 둔산동 삼성생명빌딩)','대전권은 대중교통 이용, 타지역 교육생은 주차 가능','등록시험 시간은 미확정이며 교육 중 세부일정 공지']),
-  ('GTC 입문과정','출/퇴근 대면교육','12/15(화) ~ 12/31(목)','총 12일 · 09:30~17:00',['장소: 17층 교육장','대전권은 대중교통 이용, 타지역 교육생은 주차 가능']),
-  ('유경력 입문교육','','12월 10일, 17일','',['장소: 23층 세미나실 (대전 둔산동 삼성생명빌딩)','유경력 후보자만 입과 가능']),
- ],
- 'etc':[('RP테스트','단체보험, 법인명의 중심'),('F/T','Field Training을 통해 CM 주관 현장 코칭 및 평가'),('등록심사','좌식교육(GTC 입문과정), RP테스트, F/T 결과를 바탕으로 최종 등록 여부 심사')],
- 'notes':['교육장 주소: 대전시 서구 한밭대로 755 (둔산동, 삼성생명빌딩 17층) · 대전 1호선 정부청사역 4번 출구',
-          '<b>경력증명서</b>: 국민연금 가입내역서, 고용보험 내역서, 폐업신고서 등 사업장 및 경력 기간이 확인되는 서류',
-          '<b>생/손보 유경력자 추가서류</b>: 금융사고 이력이 기재된 보험회사 경력증명서 (직전 2년 한정 / 은행, 증권사 출신 제외)'],
-}
-EDU2={
  'month':'1월','title':"27.01월 GFC 입문과정 교육일정",'org':'충청법인지역단','updated':"26. 12. 17(목) 기준",
  'period':'채용기간 12.21 ~ 12.31 (2027.01.04 입문교육 시작)',
  'rows':[
@@ -26,7 +12,12 @@ EDU2={
   ('GTC 입문과정','출/퇴근 대면교육','1/14(목) ~ 1/29(금)','총 12일 · 09:30~17:00',['장소: 17층 교육장','대전권은 대중교통 이용, 타지역 교육생은 주차 가능']),
   ('유경력 입문교육','','1월 7일, 21일','',['장소: 23층 세미나실 (대전 둔산동 삼성생명빌딩)','유경력 후보자만 입과 가능']),
  ],
+ 'etc':[('RP테스트','단체보험, 법인명의 중심'),('F/T','Field Training을 통해 CM 주관 현장 코칭 및 평가'),('등록심사','좌식교육(GTC 입문과정), RP테스트, F/T 결과를 바탕으로 최종 등록 여부 심사')],
+ 'notes':['교육장 주소: 대전시 서구 한밭대로 755 (둔산동, 삼성생명빌딩 17층) · 대전 1호선 정부청사역 4번 출구',
+          '<b>경력증명서</b>: 국민연금 가입내역서, 고용보험 내역서, 폐업신고서 등 사업장 및 경력 기간이 확인되는 서류',
+          '<b>생/손보 유경력자 추가서류</b>: 금융사고 이력이 기재된 보험회사 경력증명서 (직전 2년 한정 / 은행, 증권사 출신 제외)'],
 }
+EDU2=None  # 다음 달 일정이 나오면 EDU와 같은 형식으로 채우기
 def page(fn,title,desc,body):
     body=body.replace('%%EDU_MONTH%%',EDU['month'])
     import re as _re
@@ -322,16 +313,19 @@ def edu_rows(E):
     return r
 def edu_t(E):
     return E["title"].replace("GFC","<em>GFC</em>",1)
+def edu_next():
+    if not EDU2: return ''
+    return f'''<div class="edu-next"><div class="edu-head"><span class="edu-eb">NEXT SCHEDULE</span><h2 class="edu-mh">{edu_t(EDU2)}</h2><p class="edu-org">{EDU2['org']} · {EDU2['updated']}</p></div>
+<div class="edu-top"><span class="edu-period">{EDU2['period']}</span></div><div class="edu-list">{edu_rows(EDU2)}</div></div>'''
 def edu_html():
     etc=''.join(f'<div class="edu-etc"><b>{k}</b><p>{v}</p></div>' for k,v in EDU['etc'])
     notes=''.join(f'<li>{x}</li>' for x in EDU['notes'])
     return f'''<section class="phero has-img" style="background-image:url(assets/img/eduh.jpg)"><div class="wrap"><span class="eyebrow">교육일정</span><h1>GFC 입문과정 교육일정</h1>
 <p>{EDU['org']}</p></div></section>
 <section class="sec"><div class="wrap">
-<div class="edu-head"><span class="edu-eb">THIS MONTH</span><h2 class="edu-mh">{edu_t(EDU)}</h2><p class="edu-org">{EDU['org']} · {EDU['updated']}</p></div>
+<div class="edu-head"><span class="edu-eb">SCHEDULE</span><h2 class="edu-mh">{edu_t(EDU)}</h2><p class="edu-org">{EDU['org']} · {EDU['updated']}</p></div>
 <div class="edu-top"><span class="edu-period">{EDU['period']}</span><span class="edu-pnote">※ 해당 월에 따라 시기가 조율될 수 있습니다.</span></div><div class="edu-list">{edu_rows(EDU)}</div>
-<div class="edu-next"><div class="edu-head"><span class="edu-eb">NEXT SCHEDULE</span><h2 class="edu-mh">{edu_t(EDU2)}</h2><p class="edu-org">{EDU2['org']} · {EDU2['updated']}</p></div>
-<div class="edu-top"><span class="edu-period">{EDU2['period']}</span></div><div class="edu-list">{edu_rows(EDU2)}</div></div>
+{edu_next()}
 <h3 class="edu-h">기타 과정</h3><div class="edu-etcs">{etc}</div>
 <ul class="edu-notes">{notes}</ul>
 <div class="btns" style="justify-content:center;margin-top:28px"><a class="btn btn-primary" href="apply.html?type=consult">교육 입과 상담 신청</a><a class="btn btn-line" href="briefing.html">직무설명회 보기</a></div>
