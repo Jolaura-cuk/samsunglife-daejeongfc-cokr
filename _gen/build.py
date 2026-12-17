@@ -17,21 +17,7 @@ EDU={
           '<b>경력증명서</b>: 국민연금 가입내역서, 고용보험 내역서, 폐업신고서 등 사업장 및 경력 기간이 확인되는 서류',
           '<b>생/손보 유경력자 추가서류</b>: 금융사고 이력이 기재된 보험회사 경력증명서 (직전 2년 한정 / 은행, 증권사 출신 제외)'],
 }
-# ---------------- 검색 등록 (네이버 서치어드바이저 소유확인 코드는 아래 한 줄만 바꾸면 됩니다)
-NAVER_VERIFY='e37257ef3546de8e2bfe8ec2f7dc52c62482aa92'
-GOOGLE_VERIFY=''
-SITE='https://'+open(os.path.join(OUT,'CNAME')).read().strip()
-PAGES=[]
 def page(fn,title,desc,body):
-    PAGES.append(fn)
-    url=SITE+'/'+('' if fn=='index.html' else fn)
-    seo=f'''<link rel="canonical" href="{url}">
-<meta property="og:url" content="{url}">
-<meta property="og:site_name" content="삼성생명 GFC 채용">
-<meta property="og:image" content="{SITE}/assets/img/hero.jpg">
-<meta property="og:locale" content="ko_KR">'''
-    if NAVER_VERIFY: seo+=f'\n<meta name="naver-site-verification" content="{NAVER_VERIFY}">'
-    if GOOGLE_VERIFY: seo+=f'\n<meta name="google-site-verification" content="{GOOGLE_VERIFY}">'
     body=body.replace('%%EDU_MONTH%%',EDU['month'])
     import re as _re
     body=_re.sub(r'(img/[A-Za-z0-9_\-]+\.(?:jpg|png|svg))(?=[)"\'])',r'\1?v='+IMGV,body)
@@ -45,7 +31,6 @@ def page(fn,title,desc,body):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="website">
-{seo}
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -69,11 +54,11 @@ CTA='''<div class="wrap"><section class="cta cta2"><div class="cta-txt"><span cl
 def links(items):
     return '<div class="grid">'+''.join(f'<a class="card white" href="{h}"><h3>{t}</h3><p>{d}</p><span class="more">자세히 보기 →</span></a>' for h,t,d in items)+'</div>'
 
-T='삼성생명 GFC 채용'
+T='삼성생명 대전GFC'
 def pcards(items):
     return '<div class="grid">'+''.join(f'<a class="pcard" href="{h}"><div class="pimg" style="background-image:url(assets/img/{img})"></div><div class="pbody"><h3>{t}</h3><p>{d}</p><span class="more">자세히 보기 →</span></div></a>' for h,img,t,d in items)+'</div>'
 # ---------------- index
-page('index.html','삼성생명 GFC 채용','기업재무컨설턴트 | 삼성생명 대전삼성법인지점 GFC사업부와 함께 할 인재를 찾습니다.','''
+page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대전 삼성법인지점. 기업의 보장과 재무 위험을 함께 살피는 법인컨설팅 전문가를 모집합니다.','''
 <section class="hero-bg"><div class="wrap">
 <div class="hero-txt">
 <span class="eyebrow">SAMSUNG LIFE · 법인컨설팅 전문가 GFC 모집</span>
@@ -256,9 +241,9 @@ page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·C
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>컨설팅 활동을 뒷받침하는 <span class="c-blue">영업지원 환경</span></h2></div>
 <div class="grid">
-<div class="card bgimg noimg"><h3>기업 정보 탐색</h3><p>CRETOP / KISLINE을 활용해 기업 정보를 확인하고 상담 준비에 활용할 수 있습니다.</p></div>
-<div class="card bgimg noimg"><h3>모바일 업무지원</h3><p>사랑ON을 통해 고객·계약 조회와 설계·청약 관련 업무를 지원합니다.</p></div>
-<div class="card bgimg noimg"><h3>기업분석보고서</h3><p>급여, 퇴직금, 가업승계, 배당 등 기업의 주요 주제를 정리하는 보고서 서비스를 활용할 수 있습니다.</p></div>
+<div class="card bgimg sup" style="--img:url(../img/sup1.jpg)"><h3>기업 정보 탐색</h3><p>CRETOP / KISLINE을 활용해 기업 정보를 확인하고 상담 준비에 활용할 수 있습니다.</p></div>
+<div class="card bgimg sup" style="--img:url(../img/sup2.jpg)"><h3>모바일 업무지원</h3><p>사랑ON을 통해 고객·계약 조회와 설계·청약 관련 업무를 지원합니다.</p></div>
+<div class="card bgimg sup" style="--img:url(../img/sup3.jpg)"><h3>기업분석보고서</h3><p>급여, 퇴직금, 가업승계, 배당 등 기업의 주요 주제를 정리하는 보고서 서비스를 활용할 수 있습니다.</p></div>
 </div></div></section>
 '''+CTA)
 
@@ -292,11 +277,11 @@ page('compensation.html',f'보상 &amp; 비전 | {T}','삼성생명 GFC의 소�
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>다양한 <span class="c-blue">활동지원제도</span></h2></div>
 <div class="grid g5">
-<div class="card bgimg al noimg"><h3>학자금</h3><p>13차월 이상 근속 및 150만 Club 이상 시 자녀 1명, 대학생 연 140만원</p></div>
-<div class="card bgimg al noimg"><h3>FC몰 포인트</h3><p>13차월 이상 및 30만 Club 이상 시 제휴사에서 활용 가능한 포인트 제공</p></div>
-<div class="card bgimg al noimg"><h3>명절 선물</h3><p>설, 추석 기념선물 이용 가능 포인트 지급</p></div>
-<div class="card bgimg al noimg"><h3>경조비</h3><p>가족 결혼, 사망 시 경조비 및 화환, 상조물품 지원 (전 GFC)</p></div>
-<div class="card bgimg al noimg"><h3>장기활동 축하금</h3><p>위촉 10/15/20/25/30/40년차 20~200만원</p></div>
+<div class="card bgimg al wcard" style="--img:url(../img/w1.jpg)"><h3>학자금</h3><p>13차월 이상 근속 및 150만 Club 이상 시 자녀 1명, 대학생 연 140만원</p></div>
+<div class="card bgimg al wcard" style="--img:url(../img/w2.jpg)"><h3>FC몰 포인트</h3><p>13차월 이상 및 30만 Club 이상 시 제휴사에서 활용 가능한 포인트 제공</p></div>
+<div class="card bgimg al wcard" style="--img:url(../img/w3.jpg)"><h3>명절 선물</h3><p>설, 추석 기념선물 이용 가능 포인트 지급</p></div>
+<div class="card bgimg al wcard" style="--img:url(../img/w4.jpg)"><h3>경조비</h3><p>가족 결혼, 사망 시 경조비 및 화환, 상조물품 지원 (전 GFC)</p></div>
+<div class="card bgimg al wcard" style="--img:url(../img/w5.jpg)"><h3>장기활동 축하금</h3><p>위촉 10/15/20/25/30/40년차 20~200만원</p></div>
 </div></div></section>
 '''+CTA)
 
@@ -305,7 +290,7 @@ stories=[('한OO GFC','S은행 지점장 출신','1999년 5월 위촉 · 연도�
 ('김OO GFC','육군대령 전역','2011년 7월 위촉 · 연도상 5회 수상','국방대학교 교수, 지인소개 및 제조업 개척영업','신의 한 수 GFC, 인생의 2막을 멋지게 장식 중이다.'),
 ('맹OO GFC','GFC로 사회생활 시작','1993년 3월 위촉 · 연도상 30회 연속 수상','23~25년 삼성생명 최고영예 플래티넘 수상, 고졸로 인맥은 적었으나 컨설팅영업을 통해 시장개척','GFC가 된 것은, 제 인생 최고의 선택이었습니다.'),
 ('김OO GFC','S은행 IT직군 출신','2001년 4월 위촉 · 연도상 18회 수상','시장 개척을 통한 고객 발굴','오랜 시간 안정적인 성공을 꿈꾸려면, 같이 하고 함께 성장해야 한다!')]
-sc=''.join(f'<div class="card bgimg story noimg"><h3>{n} <small>({b})</small></h3><span class="lbl">{m}</span><p>{d}</p><p class="quote">“{q}”</p></div>' for i,(n,b,m,d,q) in enumerate(stories,1))
+sc=''.join(f'<div class="card bgimg story" style="--img:url(../img/st{i}.jpg)"><h3>{n} <small>({b})</small></h3><span class="lbl">{m}</span><p>{d}</p><p class="quote">“{q}”</p></div>' for i,(n,b,m,d,q) in enumerate(stories,1))
 page('success.html',f'성공스토리 | {T}','다양한 경력에서 출발한 선배 GFC들의 성공 사례와 커리어 패스.','''
 <section class="phero has-img" style="background-image:url(assets/img/succh.jpg)"><div class="wrap"><span class="eyebrow">성공스토리</span><h1>The Owner<br>당신의 선택이 곧 비전이 됩니다</h1>
 <p>미래를 주도하는 법인 컨설팅 동반자. 기업의 성공적인 경영과 행복을 이어주는 든든한 GFC, 당신이 바로 성공신화의 주인공입니다.</p></div></section>
@@ -404,13 +389,6 @@ page('privacy.html',f'개인정보 처리방침 | {T}','개인정보 처리방�
 <h3>6. 개인정보 보호 책임자</h3><p><span data-s="branch"></span> <span data-s="manager"></span> <span data-s="managerTitle"></span> · <a data-s="phone-link"></a> · <a data-s="email-link"></a></p>
 </div></section>''')
 print('built')
-
-# ---------------- robots.txt / sitemap.xml
-_today=time.strftime('%Y-%m-%d')
-_pri={'index.html':'1.0','recruit.html':'0.9','apply.html':'0.9','briefing.html':'0.8','privacy.html':'0.3'}
-_urls=''.join(f"  <url><loc>{SITE}/{'' if f=='index.html' else f}</loc><lastmod>{_today}</lastmod><priority>{_pri.get(f,'0.7')}</priority></url>\n" for f in PAGES)
-open(os.path.join(OUT,'sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+_urls+'</urlset>\n')
-open(os.path.join(OUT,'robots.txt'),'w').write(f'User-agent: *\nAllow: /\nDisallow: /_gen/\n\nSitemap: {SITE}/sitemap.xml\n')
 
 _c=open(_css).read()
 _c=re.sub(r'(img/[A-Za-z0-9_\-]+\.(?:jpg|png|svg))(\?v=\d+)?\)',lambda m:m.group(1)+'?v='+IMGV+')',_c)

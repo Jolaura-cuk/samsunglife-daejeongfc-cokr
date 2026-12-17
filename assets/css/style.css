@@ -784,3 +784,11 @@ a.pcard:hover{box-shadow:0 14px 30px rgba(15,22,38,.25)}
 .steps:not(.comp) .step:before{color:var(--gold)!important;font-size:15px!important;letter-spacing:.22em}
 .steps:not(.comp) .step:last-child:before{color:var(--gold-l)!important}
 .card.bgimg.story.noimg{min-height:460px;justify-content:flex-start;padding-top:34px}
+/* co.kr: photo cards added 12/17 (활동지원제도 / 성공스토리 / 영업지원) */
+.card.bgimg.wcard{min-height:360px;border-top:3px solid var(--gold);background-position:center top}
+.card.bgimg.wcard:before{background:linear-gradient(180deg,rgba(15,22,38,0) 10%,rgba(15,22,38,.6) 42%,rgba(15,22,38,.95) 100%)}
+.card.bgimg.story{min-height:460px;justify-content:flex-start;padding-top:34px;border-top:3px solid var(--gold);background-position:center}
+.card.bgimg.story:before{background:linear-gradient(180deg,rgba(15,22,38,.82) 0%,rgba(15,22,38,.72) 50%,rgba(15,22,38,.9) 100%)}
+.card.bgimg.sup{min-height:300px;border-top:3px solid var(--gold);background-position:center top}
+.card.bgimg.sup:before{background:linear-gradient(180deg,rgba(15,22,38,.05) 0%,rgba(15,22,38,.6) 45%,rgba(15,22,38,.94) 100%)}
+.card.bgimg.wcard>*,.card.bgimg.story>*,.card.bgimg.sup>*{position:relative;z-index:1}
