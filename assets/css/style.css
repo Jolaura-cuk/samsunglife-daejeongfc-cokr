@@ -832,3 +832,7 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 .fee .rise strong{background:none!important;padding:0!important;color:#9E7F45!important;font-size:34px!important;font-weight:700!important;line-height:1.2;letter-spacing:-.02em;white-space:nowrap}
 .fee .rise em{font-style:normal;font-size:17px!important;font-weight:600!important;color:#161F33!important;margin-top:2px!important}
 @media(max-width:768px){.fee .rise{flex-basis:110px!important}.fee .rise strong{font-size:24px!important}.fee .rise em{font-size:14px!important}.fee .rise .rise-k{font-size:12px}}
+
+/* FAQ: 열린 답변만 퍼스널 컬러 반투명 박스 (12/21) */
+.faq details[open]{border-color:rgba(196,166,106,.55)!important}
+.faq details[open] .a{background:rgba(196,166,106,.07);margin:0 20px 20px 20px;padding:18px 22px 18px 30px;border-radius:12px;color:var(--ink)}
