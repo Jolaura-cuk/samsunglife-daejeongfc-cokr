@@ -859,7 +859,7 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 .nc-mdrt[hidden]{display:none!important}
 @media(max-width:768px){.ncard{height:auto;min-height:0;top:14%;padding:18px 18px 20px}.nc-logo{height:22px!important}.nc-mdrt{height:36px}.nc-org{margin-top:10px}.nc-info{gap:6px 16px;margin-top:10px}.nc-en{padding-bottom:8px}.ncard-wrap{aspect-ratio:auto;height:330px}}
 /* M3: 세로 도시 전망 카드 + 가로 명함 */
-.ncard-back{left:5%!important;top:6%!important;width:42%!important;height:88%!important;transform:none!important;border-radius:10px!important;background:linear-gradient(180deg,rgba(15,22,38,.55) 0%,rgba(22,31,51,.35) 45%,rgba(15,22,38,.85) 88%,rgba(158,127,69,.85) 100%),url(../img/mainab.jpg?v=1798066378) 18% center/cover no-repeat!important;padding:26px 26px;box-sizing:border-box;display:flex;flex-direction:column;gap:18px;box-shadow:0 30px 60px -20px rgba(15,22,38,.5)!important}
+.ncard-back{left:5%!important;top:6%!important;width:42%!important;height:88%!important;transform:none!important;border-radius:10px!important;background:linear-gradient(180deg,rgba(15,22,38,.55) 0%,rgba(22,31,51,.35) 45%,rgba(15,22,38,.85) 88%,rgba(158,127,69,.85) 100%),url(../img/mainab.jpg?v=1798067036) 18% center/cover no-repeat!important;padding:26px 26px;box-sizing:border-box;display:flex;flex-direction:column;gap:18px;box-shadow:0 30px 60px -20px rgba(15,22,38,.5)!important}
 .ncard-back:after{display:none!important}
 .ncard-back img{height:34px!important;width:auto!important;max-width:none!important;align-self:flex-start;filter:brightness(0) invert(1)}
 .ncard-back span{color:rgba(226,201,143,.95);font-size:10px;letter-spacing:.32em;line-height:1.9;font-weight:600}
@@ -870,3 +870,25 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 @media(max-width:768px){.ncard-wrap{height:470px!important}.ncard{top:28%!important}}
 @media(min-width:769px){.ncard{top:29%!important}.ncard-back{gap:12px!important;padding:22px 24px!important}.ncard-back span{letter-spacing:.24em!important}}
 @media(min-width:769px){.ncard-wrap{height:500px!important}.ncard{top:27%!important}}
+/* 명함 비율·크기 .net 기준으로 통일 (12/24) */
+.ncard-wrap{container-type:inline-size;height:auto!important;aspect-ratio:885/705!important}
+.ncard-back{left:5.6%!important;top:2.8%!important;width:45.3%!important;height:90%!important;padding:6.5cqw 5.4cqw!important;gap:4cqw!important}
+.ncard-back img{height:6.6cqw!important}
+.ncard-back span{font-size:max(8px,1.65cqw)!important;letter-spacing:.3em!important}
+.ncard{left:26.5%!important;top:31.5%!important;width:69.5%!important;height:auto!important;min-height:0!important;padding:4.4cqw 4.6cqw 4.2cqw!important;box-sizing:border-box}
+.ncard:after{height:.8cqw!important}
+.nc-logo{height:5.6cqw!important}
+.nc-org{margin-top:3.2cqw!important;font-size:max(10px,1.55cqw)!important}
+.nc-name{margin-top:1.2cqw!important;gap:1.4cqw!important}
+.nc-name b{font-size:max(18px,3.9cqw)!important}
+.nc-name span{font-size:max(11px,1.8cqw)!important}
+.nc-en{margin-top:1.2cqw!important;font-size:max(8px,1.4cqw)!important;padding-bottom:2.4cqw!important}
+.nc-info{margin-top:2.2cqw!important;gap:1.3cqw 3.6cqw!important}
+.nc-info div{gap:.3cqw!important}
+.nc-info span{font-size:max(8px,1.2cqw)!important}
+.nc-info b{font-size:max(12px,1.95cqw)!important}
+.nc-info .nc-wide b{font-size:max(10.5px,1.6cqw)!important}
+.nc-mdrt{height:7cqw!important}
+@media(max-width:768px){.ncard-wrap{height:auto!important;aspect-ratio:1/1!important}.ncard{top:26%!important;left:22%!important;width:74%!important}.ncard-back{width:45.3%!important}.ncard{left:26.5%!important;top:31.5%!important;width:69.5%!important}}
+@media(max-width:768px){.ncard-wrap{aspect-ratio:1/1.12!important}.ncard{top:24%!important;left:13%!important;width:83%!important;padding:18px 18px 18px!important}.nc-info{gap:6px 14px!important}.nc-info b{font-size:11.5px!important}.nc-info .nc-wide b{font-size:10.5px!important}.ncard-back{width:52%!important}}
+@media(max-width:768px){.ncard{top:28%!important}.ncard-wrap{aspect-ratio:1/1.16!important}}
