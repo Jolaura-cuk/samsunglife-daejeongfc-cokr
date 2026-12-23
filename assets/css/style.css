@@ -858,3 +858,15 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 @media(max-width:768px){.ncard{left:10%;width:84%;height:64%;top:24%}.ncard-back{width:84%}.nc-name b{font-size:22px}.nc-org{font-size:11px}.nc-info b{font-size:12.5px}.nc-info .nc-wide b{font-size:11px}.nc-info span{font-size:9px}.nc-en{font-size:9px}}
 .nc-mdrt[hidden]{display:none!important}
 @media(max-width:768px){.ncard{height:auto;min-height:0;top:14%;padding:18px 18px 20px}.nc-logo{height:22px!important}.nc-mdrt{height:36px}.nc-org{margin-top:10px}.nc-info{gap:6px 16px;margin-top:10px}.nc-en{padding-bottom:8px}.ncard-wrap{aspect-ratio:auto;height:330px}}
+/* M3: 세로 도시 전망 카드 + 가로 명함 */
+.ncard-back{left:5%!important;top:6%!important;width:42%!important;height:88%!important;transform:none!important;border-radius:10px!important;background:linear-gradient(180deg,rgba(15,22,38,.55) 0%,rgba(22,31,51,.35) 45%,rgba(15,22,38,.85) 88%,rgba(158,127,69,.85) 100%),url(../img/mainab.jpg?v=1798066378) 18% center/cover no-repeat!important;padding:26px 26px;box-sizing:border-box;display:flex;flex-direction:column;gap:18px;box-shadow:0 30px 60px -20px rgba(15,22,38,.5)!important}
+.ncard-back:after{display:none!important}
+.ncard-back img{height:34px!important;width:auto!important;max-width:none!important;align-self:flex-start;filter:brightness(0) invert(1)}
+.ncard-back span{color:rgba(226,201,143,.95);font-size:10px;letter-spacing:.32em;line-height:1.9;font-weight:600}
+.ncard{left:28%!important;top:30%!important;width:68%!important}
+@media(max-width:768px){.ncard-back{width:52%!important;padding:16px}.ncard-back img{height:22px!important}.ncard-back span{font-size:8px}.ncard{left:16%!important;top:34%!important;width:80%!important}.ncard-wrap{height:380px}}
+.ncard-wrap{aspect-ratio:auto!important;height:470px}
+.ncard{top:24%!important}
+@media(max-width:768px){.ncard-wrap{height:470px!important}.ncard{top:28%!important}}
+@media(min-width:769px){.ncard{top:29%!important}.ncard-back{gap:12px!important;padding:22px 24px!important}.ncard-back span{letter-spacing:.24em!important}}
+@media(min-width:769px){.ncard-wrap{height:500px!important}.ncard{top:27%!important}}

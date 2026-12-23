@@ -92,7 +92,7 @@ page('index.html','삼성생명 대전GFC | 구영모 팀장','기업재무컨�
 </div><p class="note">월 과세표준 기준 삼성생명 GFC사업부 2025년 평균, 근속은 2026년 2월 말 기준. 개인별 활동 결과에 따라 달라질 수 있습니다.</p></div></div>
 
 <section class="sec"><div class="wrap">
-<div class="split"><div class="ncard-wrap" role="img" aria-label="모집 담당자 명함"><div class="ncard-back"></div>
+<div class="split"><div class="ncard-wrap" role="img" aria-label="모집 담당자 명함"><div class="ncard-back"><img src="assets/img/logo-sfn.png" alt=""><span>GROUP FINANCIAL<br>CONSULTANT</span></div>
 <div class="ncard"><img class="nc-logo" src="assets/img/logo-sfn-black.png" alt="Samsung Financial Networks"><img class="nc-mdrt" src="assets/img/mdrt.png" alt="MDRT" data-nc="mdrt" hidden>
 <p class="nc-org" data-nc="org"></p><p class="nc-name"><b data-nc="manager"></b><span data-nc="managerTitle"></span></p><p class="nc-en">GROUP FINANCIAL CONSULTANT</p>
 <div class="nc-info"><div><span>MOBILE</span><b data-nc="phone"></b></div><div><span>E-MAIL</span><b data-nc="email"></b></div><div class="nc-wide"><span>OFFICE</span><b data-nc="addr"></b></div></div></div></div>
