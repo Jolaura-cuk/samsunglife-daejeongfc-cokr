@@ -92,7 +92,11 @@ page('index.html','삼성생명 대전GFC | 구영모 팀장','기업재무컨�
 </div><p class="note">월 과세표준 기준 삼성생명 GFC사업부 2025년 평균, 근속은 2026년 2월 말 기준. 개인별 활동 결과에 따라 달라질 수 있습니다.</p></div></div>
 
 <section class="sec"><div class="wrap">
-<div class="split"><div class="simg" style="background-image:url(assets/img/mainab.jpg)" role="img" aria-label="기업 재무 상담 테이블"></div>
+<div class="split"><div class="ncard-wrap" role="img" aria-label="모집 담당자 명함"><div class="ncard-back"></div>
+<div class="ncard"><img class="nc-logo" src="assets/img/logo-sfn-black.png" alt="Samsung Financial Networks"><img class="nc-mdrt" src="assets/img/mdrt.png" alt="MDRT" data-nc="mdrt" hidden>
+<p class="nc-org" data-nc="org"></p><p class="nc-name"><b data-nc="manager"></b><span data-nc="managerTitle"></span></p><p class="nc-en">GROUP FINANCIAL CONSULTANT</p>
+<div class="nc-info"><div><span>MOBILE</span><b data-nc="phone"></b></div><div><span>E-MAIL</span><b data-nc="email"></b></div><div class="nc-wide"><span>OFFICE</span><b data-nc="addr"></b></div></div></div></div>
+<script>(function(){var S=window.SITE||{};var v={org:(S.specialty?S.orgUnit+' · '+S.specialty:S.orgUnit),manager:S.manager,managerTitle:S.managerTitle,phone:S.phone,email:S.email,addr:(S.zip?S.zip+' ':'')+(S.address||'').replace(/ ?(대전)?삼성법인지점$/,'')};document.querySelectorAll('.ncard [data-nc]').forEach(function(e){var k=e.getAttribute('data-nc');if(k==='mdrt'){if(S.mdrt)e.hidden=false;}else e.textContent=v[k]||'';});})();</script>
 <div class="sec-head" style="margin:0"><span class="eyebrow">NEW CAREER</span><h2>경험을 전문성으로 이어가는 <span class="c-blue">새로운 커리어</span></h2>
 <p>삼성생명 GFC(Group Financial Consultant)는 기업의 보장과 재무 위험을 함께 살피는 법인컨설팅 전문가입니다. 체계적인 양성 프로그램과 지원 시스템을 바탕으로 금융전문가로 성장할 수 있습니다.</p>
 <div class="btns"><a class="btn btn-line" href="about.html">GFC 소개 보기</a></div></div></div>
@@ -387,7 +391,7 @@ page('apply.html',f'지원하기 | {T}','삼성생명 GFC 위촉 컨설턴트 �
 </form>
 <div class="bizcard"><span class="bc-tag">모집 담당자</span>
 <div class="bc-left"><img class="bc-logo" src="assets/img/logo-sfn.png" alt="Samsung Financial Networks"><img class="bc-mdrt" src="assets/img/mdrt.png" alt="MDRT Member" data-mdrt></div>
-<div class="bc-right"><div class="bc-nm"><strong class="bc-name"><span data-s="manager"></span></strong><span class="bc-title" data-s="managerTitle"></span></div><span class="bc-org" data-s="orgUnit"></span><span class="bc-spec" data-s="specialty" data-spec></span>
+<div class="bc-right"><div class="bc-nm"><strong class="bc-name"><span data-nc="manager"></span></strong><span class="bc-title" data-nc="managerTitle"></span></div><span class="bc-org" data-s="orgUnit"></span><span class="bc-spec" data-s="specialty" data-spec></span>
 <b class="bc-co">삼성생명</b><span class="bc-addr"><span data-s="zip"></span> <span data-s="address"></span></span>
 <span class="bc-tel" data-office>T <span data-s="officeTel"></span><span data-fax> &nbsp;F <span data-s="fax"></span></span></span><span class="bc-mobrow"><em>Mobile</em> <a class="bc-mobile" data-s="phone-link"></a></span><span class="bc-mailrow"><em>E-mail</em> <a class="bc-mail" data-s="email-link"></a></span></div></div>
 </div></div></section>
@@ -415,7 +419,7 @@ page('privacy.html',f'개인정보 처리방침 | {T}','개인정보 처리방�
 <h3>3. 보유 기간</h3><p>상담 완료 후 1년간 보관 후 지체 없이 파기합니다. 본인이 삭제를 요청하면 즉시 파기합니다.</p>
 <h3>4. 제3자 제공</h3><p>수집한 개인정보는 모집 담당자 외 제3자에게 제공하지 않습니다. 신청서는 이메일 전송 서비스를 통해 모집 담당자에게 전달됩니다.</p>
 <h3>5. 동의 거부 권리</h3><p>개인정보 수집·이용에 동의하지 않을 수 있으며, 이 경우 온라인 신청이 제한됩니다. 전화로도 상담하실 수 있습니다.</p>
-<h3>6. 개인정보 보호 책임자</h3><p><span data-s="branch"></span> <span data-s="manager"></span> <span data-s="managerTitle"></span> · <a data-s="phone-link"></a> · <a data-s="email-link"></a></p>
+<h3>6. 개인정보 보호 책임자</h3><p><span data-s="branch"></span> <span data-nc="manager"></span> <span data-nc="managerTitle"></span> · <a data-s="phone-link"></a> · <a data-s="email-link"></a></p>
 </div></section>''')
 print('built')
 

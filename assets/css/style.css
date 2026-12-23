@@ -836,3 +836,25 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 /* FAQ: 열린 답변만 퍼스널 컬러 반투명 박스 (12/21) */
 .faq details[open]{border-color:rgba(196,166,106,.55)!important}
 .faq details[open] .a{background:rgba(196,166,106,.07);margin:0 20px 20px 20px;padding:18px 22px 18px 30px;border-radius:12px;color:var(--ink)}
+/* NEW CAREER 명함 카드 (co.kr 네이비·골드) */
+.ncard-wrap{position:relative;aspect-ratio:4/3;border-radius:4px;background:linear-gradient(160deg,#F4F2EC,#EAE5D8);overflow:hidden}
+.ncard-back{position:absolute;left:4%;top:7%;width:76%;height:58%;border-radius:10px;background:linear-gradient(120deg,#0F1626 0%,#161F33 45%,#2A3550 75%,#C4A66A 140%);transform:rotate(-4deg);box-shadow:0 24px 50px rgba(15,22,38,.28)}
+.ncard-back:after{content:"";position:absolute;inset:0;border-radius:10px;background:linear-gradient(115deg,transparent 55%,rgba(226,201,143,.35) 75%,transparent 90%)}
+.ncard{position:absolute;left:17%;top:15%;width:76%;min-height:58%;border-radius:10px;background:#FFFEFB;box-shadow:0 26px 50px rgba(15,22,38,.22);padding:28px 30px 30px;display:flex;flex-direction:column;overflow:hidden}
+.ncard:after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#161F33,#C4A66A,#E2C98F)}
+.nc-logo{height:32px!important;width:auto!important;max-width:none!important;align-self:flex-start}
+.nc-mdrt{position:absolute;right:6%;top:7%;height:52px;width:auto}
+.nc-org{margin:18px 0 0;font-size:13px;color:#5A6070;letter-spacing:.02em}
+.nc-name{margin:6px 0 0;display:flex;align-items:baseline;gap:10px}
+.nc-name b{font-size:30px;font-weight:700;color:#161F33;letter-spacing:.12em}
+.nc-name span{font-size:15px;font-weight:600;color:#9E7F45}
+.nc-en{margin:4px 0 0;font-size:11px;letter-spacing:.28em;color:#9AA0AC;padding-bottom:14px;border-bottom:1px solid #ECE7DC}
+.nc-info{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:14px}
+.nc-info div{display:flex;flex-direction:column;gap:3px}
+.nc-info .nc-wide{flex-basis:100%}
+.nc-info span{font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#B8955A}
+.nc-info b{font-size:15px;font-weight:600;color:#161F33}
+.nc-info .nc-wide b{font-size:13px;font-weight:500;color:#3A4050}
+@media(max-width:768px){.ncard{left:10%;width:84%;height:64%;top:24%}.ncard-back{width:84%}.nc-name b{font-size:22px}.nc-org{font-size:11px}.nc-info b{font-size:12.5px}.nc-info .nc-wide b{font-size:11px}.nc-info span{font-size:9px}.nc-en{font-size:9px}}
+.nc-mdrt[hidden]{display:none!important}
+@media(max-width:768px){.ncard{height:auto;min-height:0;top:14%;padding:18px 18px 20px}.nc-logo{height:22px!important}.nc-mdrt{height:36px}.nc-org{margin-top:10px}.nc-info{gap:6px 16px;margin-top:10px}.nc-en{padding-bottom:8px}.ncard-wrap{aspect-ratio:auto;height:330px}}
