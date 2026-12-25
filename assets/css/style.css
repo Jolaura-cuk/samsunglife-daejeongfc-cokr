@@ -859,7 +859,7 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 .nc-mdrt[hidden]{display:none!important}
 @media(max-width:768px){.ncard{height:auto;min-height:0;top:14%;padding:18px 18px 20px}.nc-logo{height:22px!important}.nc-mdrt{height:36px}.nc-org{margin-top:10px}.nc-info{gap:6px 16px;margin-top:10px}.nc-en{padding-bottom:8px}.ncard-wrap{aspect-ratio:auto;height:330px}}
 /* M3: 세로 도시 전망 카드 + 가로 명함 */
-.ncard-back{left:5%!important;top:6%!important;width:42%!important;height:88%!important;transform:none!important;border-radius:10px!important;background:linear-gradient(180deg,rgba(15,22,38,.55) 0%,rgba(22,31,51,.35) 45%,rgba(15,22,38,.85) 88%,rgba(158,127,69,.85) 100%),url(../img/mainab.jpg?v=1798074822) 18% center/cover no-repeat!important;padding:26px 26px;box-sizing:border-box;display:flex;flex-direction:column;gap:18px;box-shadow:0 30px 60px -20px rgba(15,22,38,.5)!important}
+.ncard-back{left:5%!important;top:6%!important;width:42%!important;height:88%!important;transform:none!important;border-radius:10px!important;background:linear-gradient(180deg,rgba(15,22,38,.55) 0%,rgba(22,31,51,.35) 45%,rgba(15,22,38,.85) 88%,rgba(158,127,69,.85) 100%),url(../img/mainab.jpg?v=1798224865) 18% center/cover no-repeat!important;padding:26px 26px;box-sizing:border-box;display:flex;flex-direction:column;gap:18px;box-shadow:0 30px 60px -20px rgba(15,22,38,.5)!important}
 .ncard-back:after{display:none!important}
 .ncard-back img{height:34px!important;width:auto!important;max-width:none!important;align-self:flex-start;filter:brightness(0) invert(1)}
 .ncard-back span{color:rgba(226,201,143,.95);font-size:10px;letter-spacing:.32em;line-height:1.9;font-weight:600}
