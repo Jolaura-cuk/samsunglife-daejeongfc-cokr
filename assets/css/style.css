@@ -859,7 +859,7 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 .nc-mdrt[hidden]{display:none!important}
 @media(max-width:768px){.ncard{height:auto;min-height:0;top:14%;padding:18px 18px 20px}.nc-logo{height:22px!important}.nc-mdrt{height:36px}.nc-org{margin-top:10px}.nc-info{gap:6px 16px;margin-top:10px}.nc-en{padding-bottom:8px}.ncard-wrap{aspect-ratio:auto;height:330px}}
 /* M3: 세로 도시 전망 카드 + 가로 명함 */
-.ncard-back{left:5%!important;top:6%!important;width:42%!important;height:88%!important;transform:none!important;border-radius:10px!important;background:linear-gradient(180deg,rgba(15,22,38,.55) 0%,rgba(22,31,51,.35) 45%,rgba(15,22,38,.85) 88%,rgba(158,127,69,.85) 100%),url(../img/mainab.jpg?v=1798646669) 18% center/cover no-repeat!important;padding:26px 26px;box-sizing:border-box;display:flex;flex-direction:column;gap:18px;box-shadow:0 30px 60px -20px rgba(15,22,38,.5)!important}
+.ncard-back{left:5%!important;top:6%!important;width:42%!important;height:88%!important;transform:none!important;border-radius:10px!important;background:linear-gradient(180deg,rgba(15,22,38,.55) 0%,rgba(22,31,51,.35) 45%,rgba(15,22,38,.85) 88%,rgba(158,127,69,.85) 100%),url(../img/mainab.jpg?v=1798646802) 18% center/cover no-repeat!important;padding:26px 26px;box-sizing:border-box;display:flex;flex-direction:column;gap:18px;box-shadow:0 30px 60px -20px rgba(15,22,38,.5)!important}
 .ncard-back:after{display:none!important}
 .ncard-back img{height:34px!important;width:auto!important;max-width:none!important;align-self:flex-start;filter:brightness(0) invert(1)}
 .ncard-back span{color:rgba(226,201,143,.95);font-size:10px;letter-spacing:.32em;line-height:1.9;font-weight:600}
@@ -919,8 +919,8 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 .nc-info .nc-wide b{font-size:max(10.5px,1.5cqw)!important}
 }
 /* 직무설명회 일정 카드 + 일정 선택 */
-.ev-12{background-image:linear-gradient(90deg,rgba(255,253,248,.90) 0%,rgba(255,253,248,.80) 45%,rgba(255,253,248,.45) 100%),url(../img/evbg_12.jpg?v=1798646669)}
-.ev-26{background-image:linear-gradient(90deg,rgba(255,253,248,.90) 0%,rgba(255,253,248,.80) 45%,rgba(255,253,248,.45) 100%),url(../img/evbg_26.jpg?v=1798646669)}
+.ev-12{background-image:linear-gradient(90deg,rgba(255,253,248,.90) 0%,rgba(255,253,248,.80) 45%,rgba(255,253,248,.45) 100%),url(../img/evbg_12.jpg?v=1798646802)}
+.ev-26{background-image:linear-gradient(90deg,rgba(255,253,248,.90) 0%,rgba(255,253,248,.80) 45%,rgba(255,253,248,.45) 100%),url(../img/evbg_26.jpg?v=1798646802)}
 .evs .ev{background-size:cover;background-position:center bottom}
 .form.paper .evopt.evnext{background:#F8F2E4;border-color:#E3D4AF}
 .evs{display:flex;flex-direction:column;gap:22px}
@@ -939,7 +939,7 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 .vC .r1 .dt2 b{display:block;font-size:38px;line-height:1.2;letter-spacing:-.03em}.vC .r1 .dt2 .d{color:#8A6C35}
 .dt3{display:grid;grid-template-columns:auto 1fr;gap:0 26px}.vC .r1 .dt3 b{font-size:32px;line-height:1.2;letter-spacing:-.03em}.vC .r1 .dt3 em{display:block}.vC .r1 .dt3 .d{padding-right:26px;border-right:1.5px solid rgba(20,30,50,.2)}
 .ev-go{position:relative;display:flex;align-items:center;margin:18px 40px 32px;height:54px;font-size:22px;font-weight:800;letter-spacing:-.02em;text-decoration:none;transition:transform .15s,box-shadow .15s,filter .15s}.ev-go i{display:grid;place-items:center;font-style:normal;transition:transform .15s}.ev-go svg{width:22px;height:22px}.ev-go u{display:none;text-decoration:none}.ev-go:hover{transform:translateY(-2px)}.ev-go:active{transform:translateY(2px)}
-.b4{justify-content:center;border-radius:3px;background:#161F33;color:#fff;box-shadow:0 8px 18px rgba(22,31,51,.32)}.b4:hover{filter:brightness(1.12)}
+.b4{justify-content:center;border-radius:3px;background:#C4A66A;color:#161F33;box-shadow:0 8px 18px rgba(158,127,69,.30)}.b4:hover{filter:brightness(1.12)}
 #apply-briefing{scroll-margin-top:96px}#apply-briefing button[type=submit]{font-size:22px;font-weight:800;letter-spacing:-.02em}
 .evpick{border:0;margin:0;padding:0;display:grid;gap:10px;min-width:0}.evpick legend{font-weight:700;font-size:15px;padding:0;margin-bottom:8px}
 .form.paper .evopt{display:flex;flex-direction:row;align-items:center;gap:14px;padding:14px 18px;border:1px solid var(--line);border-radius:4px;background:#fff;cursor:pointer}
