@@ -859,7 +859,7 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 .nc-mdrt[hidden]{display:none!important}
 @media(max-width:768px){.ncard{height:auto;min-height:0;top:14%;padding:18px 18px 20px}.nc-logo{height:22px!important}.nc-mdrt{height:36px}.nc-org{margin-top:10px}.nc-info{gap:6px 16px;margin-top:10px}.nc-en{padding-bottom:8px}.ncard-wrap{aspect-ratio:auto;height:330px}}
 /* M3: 세로 도시 전망 카드 + 가로 명함 */
-.ncard-back{left:5%!important;top:6%!important;width:42%!important;height:88%!important;transform:none!important;border-radius:10px!important;background:linear-gradient(180deg,rgba(15,22,38,.55) 0%,rgba(22,31,51,.35) 45%,rgba(15,22,38,.85) 88%,rgba(158,127,69,.85) 100%),url(../img/mainab.jpg?v=1798645701) 18% center/cover no-repeat!important;padding:26px 26px;box-sizing:border-box;display:flex;flex-direction:column;gap:18px;box-shadow:0 30px 60px -20px rgba(15,22,38,.5)!important}
+.ncard-back{left:5%!important;top:6%!important;width:42%!important;height:88%!important;transform:none!important;border-radius:10px!important;background:linear-gradient(180deg,rgba(15,22,38,.55) 0%,rgba(22,31,51,.35) 45%,rgba(15,22,38,.85) 88%,rgba(158,127,69,.85) 100%),url(../img/mainab.jpg?v=1798646193) 18% center/cover no-repeat!important;padding:26px 26px;box-sizing:border-box;display:flex;flex-direction:column;gap:18px;box-shadow:0 30px 60px -20px rgba(15,22,38,.5)!important}
 .ncard-back:after{display:none!important}
 .ncard-back img{height:34px!important;width:auto!important;max-width:none!important;align-self:flex-start;filter:brightness(0) invert(1)}
 .ncard-back span{color:rgba(226,201,143,.95);font-size:10px;letter-spacing:.32em;line-height:1.9;font-weight:600}
@@ -919,8 +919,8 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 .nc-info .nc-wide b{font-size:max(10.5px,1.5cqw)!important}
 }
 /* 직무설명회 일정 카드 + 일정 선택 */
-.ev-12{background-image:linear-gradient(90deg,rgba(255,253,248,.90) 0%,rgba(255,253,248,.80) 45%,rgba(255,253,248,.45) 100%),url(../img/evbg_12.jpg?v=1798645701)}
-.ev-26{background-image:linear-gradient(90deg,rgba(255,253,248,.90) 0%,rgba(255,253,248,.80) 45%,rgba(255,253,248,.45) 100%),url(../img/evbg_26.jpg?v=1798645701)}
+.ev-12{background-image:linear-gradient(90deg,rgba(255,253,248,.90) 0%,rgba(255,253,248,.80) 45%,rgba(255,253,248,.45) 100%),url(../img/evbg_12.jpg?v=1798646193)}
+.ev-26{background-image:linear-gradient(90deg,rgba(255,253,248,.90) 0%,rgba(255,253,248,.80) 45%,rgba(255,253,248,.45) 100%),url(../img/evbg_26.jpg?v=1798646193)}
 .evs .ev{background-size:cover;background-position:center bottom}
 .form.paper .evopt.evnext{background:#F8F2E4;border-color:#E3D4AF}
 .evs{display:flex;flex-direction:column;gap:22px}
@@ -931,6 +931,7 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 .ev-hd h3{color:#fff;font-size:22px;margin:0;line-height:1.35}.ev-hd p{color:#fff;margin:4px 0 0;font-size:16px;font-weight:600}
 .ev-dl{margin:0;padding:22px 26px 6px;flex:1;display:flex;flex-direction:column;justify-content:center}.ev-dl a{color:inherit;text-decoration:none}
 .ev-dl dd{margin:0;color:var(--ink)}.ev-dl dd b{font-weight:800;letter-spacing:-.02em}.ev-dl small{font-weight:600;color:var(--body)}.ev-dl dt{font-weight:800;color:#8A6C35}
+.ev-hd em{display:block;font-style:normal;font-weight:700;color:#E2C98F}.h1,.h2{min-height:112px;box-sizing:border-box}.h1 em{font-size:14px;letter-spacing:.16em;margin-bottom:6px}.h1 .ev-hd h3{font-size:28px;letter-spacing:-.02em}.h2 em{font-size:16px;margin-bottom:6px}.h2 .ev-hd h3{font-size:25px;letter-spacing:-.03em;word-break:keep-all}.h3{min-height:112px;box-sizing:border-box}
 .nw{white-space:nowrap}.ev-ic{display:grid;place-items:center;flex:none}.ev-ic svg{width:56%;height:56%}
 .vC{gap:14px}.vC>div{display:flex;align-items:baseline;gap:16px}.vC .ev-ic{display:none}.vC dt{font-size:15px;flex:0 0 36px}.vC dd b{font-size:20px}.vC dd small{font-size:15px}
 .vC .r1{display:block;padding-bottom:14px;border-bottom:2px solid #C4A66A}.vC .r1 dt{display:none}.vC .r1 dd{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}.vC .r1 dd{display:block!important}.vC em{display:none;font-style:normal;font-size:15px;font-weight:800;letter-spacing:0;color:#8A6C35;margin-bottom:6px}
@@ -947,5 +948,5 @@ em,i,.edu-mh em,h1 em,h2 em{font-style:normal!important}
 .form.paper .evopt:has(input:checked){border-color:#C4A66A;box-shadow:0 0 0 1px #C4A66A;background:var(--blue-50)}
 @media(min-width:901px){#apply-briefing label:has(textarea){flex:1}#apply-briefing textarea{flex:1}}
 @media(max-width:900px){#apply-briefing{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){#apply-briefing{padding:28px 22px}.ev-top{padding:18px;gap:16px}.ev-date{padding-right:16px}.ev-date b{font-size:34px}.ev-hd h3{font-size:19px}.ev-hd p{font-size:15px}.ev-dl{padding:16px 18px 4px}.ev-go{margin:12px 18px 24px;font-size:19px;height:62px}.ev-go.b2 span{padding-left:16px}.b2 u{display:none}.b2 i{padding:0 18px}.b1{padding-left:22px}.b3{padding-left:18px}.vA>div{grid-template-columns:40px 40px 1fr;column-gap:12px}.vA .ev-ic{width:38px;height:38px}.vA dt{font-size:15px}.vA dd b{font-size:18px}.vA dd small{font-size:14px;margin-left:4px}.vB dd b{font-size:16px}.vB>div{padding:13px 12px}.vC .r1 .dt1 b,.vC .r1 .dt2 b{font-size:31px}.dt3{gap:0 14px}.vC .r1 .dt3 .d{padding-right:14px}.vC .r1 .dt3 b{font-size:23px}}
+@media(max-width:640px){#apply-briefing{padding:28px 22px}.ev-top{padding:18px;gap:16px}.ev-date{padding-right:16px}.ev-date b{font-size:34px}.ev-hd h3{font-size:19px}.ev-hd p{font-size:15px}.h1 .ev-hd h3{font-size:23px}.h2 .ev-hd h3{font-size:20px}.h1,.h2,.h3{min-height:96px}.ev-dl{padding:16px 18px 4px}.ev-go{margin:12px 18px 24px;font-size:19px;height:62px}.ev-go.b2 span{padding-left:16px}.b2 u{display:none}.b2 i{padding:0 18px}.b1{padding-left:22px}.b3{padding-left:18px}.vA>div{grid-template-columns:40px 40px 1fr;column-gap:12px}.vA .ev-ic{width:38px;height:38px}.vA dt{font-size:15px}.vA dd b{font-size:18px}.vA dd small{font-size:14px;margin-left:4px}.vB dd b{font-size:16px}.vB>div{padding:13px 12px}.vC .r1 .dt1 b,.vC .r1 .dt2 b{font-size:31px}.dt3{gap:0 14px}.vC .r1 .dt3 .d{padding-right:14px}.vC .r1 .dt3 b{font-size:23px}}
 /* /일정 카드 */
