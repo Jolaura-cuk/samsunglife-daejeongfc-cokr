@@ -54,7 +54,7 @@ def page(fn,title,desc,body):
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=112">
+<link rel="stylesheet" href="assets/css/style.css?v=113">
 <script src="assets/js/config.js?v=101"></script>
 </head>
 <body>
